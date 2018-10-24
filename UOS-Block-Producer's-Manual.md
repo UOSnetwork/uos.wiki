@@ -43,7 +43,7 @@ Clone the UOS code repository:
 
 `git submodule update --init --recursive`
 
-`./eosio_build.sh`
+`./eosio_build.sh -s UOS`
 
 If you have never run the build script before, it will install all the prerequisites (this is where sudo privileges are required) and build the UOS software. You do not need to run this script as sudo as it will ask you for a sudoers password during the install process. Depending on your instance's cpu power, this script will take some time to run, so be patient.
 Finally, run the install script:
@@ -102,7 +102,7 @@ replace the list of p2p peers at the end of the file with the current list:
 
 `p2p-peer-address = 159.69.157.42:9876`
 
-Download the **genesis.json** file to the /uosdata/data/ directory.
+Download the **[genesis.json](https://github.com/UOSnetwork/uos.docs/blob/master/testnetv1/genesis.json)** file to the /uosdata/data/ directory.
 You can now start nodeos. For the first time, you will need to reference the **genesis.json** file. In the case you tried to start nodeos prematurely, you'll need to delete all blocks using the following command:
 
 `nodeos --delete-all-blocks --data-dir /uosdata/data/ --genesis-json /uosdata/data/genesis.json --config-dir /uosdata/data "$@" > /uosdata/data/stdout.txt 2> /uosdata/data/stderr.txt &`
