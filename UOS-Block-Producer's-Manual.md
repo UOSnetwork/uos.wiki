@@ -92,15 +92,15 @@ You'll need to change/update the following values:
 
 replace the list of p2p peers at the end of the file with the current list:
 
-`p2p-peer-address = 159.69.157.38:9876`
+`p2p-peer-address = node-1.uos.network:9876`
 
-`p2p-peer-address = 159.69.157.39:9876`
+`p2p-peer-address = node-2.uos.network:9876`
 
-`p2p-peer-address = 159.69.157.40:9876`
+`p2p-peer-address = node-3.uos.network:9876`
 
-`p2p-peer-address = 159.69.157.41:9876`
+`p2p-peer-address = node-4.uos.network:9876`
 
-`p2p-peer-address = 159.69.157.42:9876`
+`p2p-peer-address = node-5.uos.network:9876`
 
 Download the **[genesis.json](https://github.com/UOSnetwork/uos.docs/blob/master/testnetv1/genesis.json)** file to the /uosdata/data/ directory.
 You can now start nodeos. For the first time, you will need to reference the **genesis.json** file. In the case you tried to start nodeos prematurely, you'll need to delete all blocks using the following command:
