@@ -224,6 +224,15 @@ tail -f ~/uosdata/uos/data/stderr.txt
 
 This should give you a running list of blocks and Block Producers.
 
+### 12. Register your node
+Finally, you must register your node on the chain as a block producer. To register, issue the following command:
+
+```
+cleos system regproducer <producer name> <producer public key> <producer website> <three digit ISO location code>
+```
+
+Your account is now registered as a producer on the testnet.
+
 ## Troubleshooting and maintenance <a name="troubleshoot"></a>
 
 Checking if the node is running:
@@ -251,6 +260,12 @@ nodeos --data-dir ~/uosdata/uos/data/ --genesis-json ~/uosdata/uos/data/genesis.
 ```
 
 You might want to do this if you started your node prematurely without properly following the instructions.
+
+BPs are expected to perform regular maintenance. Prior to initiating maintenance, you must unregister your producing instance, you can use the following command:
+
+```
+cleos system unregprod <producer name>
+```
 
 Feel free to talk to the developers in the chat.
 
